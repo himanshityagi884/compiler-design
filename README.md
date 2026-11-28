@@ -72,12 +72,12 @@ pip install pandas notebook
 
 ## How to Run
 
-**Google Colab:** Upload `compiler_updated.ipynb` to Colab and select **Runtime > Run all**.
+**Google Colab:** Upload `compiler_updated_(1).ipynb` to Colab and select **Runtime > Run all**.
 
 **Local system:**
 
 ```bash
-jupyter notebook compiler_updated.ipynb
+jupyter notebook compiler_updated_(1).ipynb
 ```
 
 Run the cells in order. The LL(1) parser (Topic 5) uses the grammar and the FIRST and FOLLOW sets from Topic 2, so run the Topic 2 code cell before it.
